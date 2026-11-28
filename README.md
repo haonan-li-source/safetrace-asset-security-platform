@@ -4,6 +4,8 @@
 
 SafeTrace is an interactive prototype for protecting electric bicycles, cross-border luggage, and other high-value assets. It extends a basic GPS and BeiDou tracking concept into a decision workflow for device status, route review, geofence events, tiered alerts, and user response.
 
+The project was recognized as a provincial outstanding entrepreneurship project and received an RMB 15,000 university entrepreneurship grant.
+
 ![SafeTrace prototype interface](docs/prototype-screenshot.png)
 
 ## Prototype capabilities
@@ -28,7 +30,11 @@ prototype/
 
 ## My contribution
 
-I served as technical lead within a five-person team. My documented responsibilities covered product-technology planning, prototype-logic maintenance, functional module design, and technical-feasibility analysis. Yang Feixi led overall project planning, schedule coordination, and financial management.
+I led the technical work in a five-person team and contributed across product planning, prototype architecture, scenario design, rule logic, feasibility analysis, validation, and final materials. I developed and maintained the interactive JavaScript prototype, including route replay, geofence and SOS events, device-status views, structured logs, and explainable response prompts. Overall schedule and financial coordination were shared within the team, with Yang Feixi taking primary responsibility for those two areas.
+
+## Scenario evaluation and conclusion
+
+Three simulated scenarios were used to verify the complete sense-assess-respond flow. The prototype combines route, geofence, battery, time, and SOS context to produce a risk level, the reasons behind it, and a corresponding response recommendation. The result is a working decision-support demonstration rather than a location-only mock-up. Because all events are simulated, the project does not claim detection accuracy, real-world loss reduction, hardware reliability, or commercial adoption.
 
 ## Evidence and limits
 
