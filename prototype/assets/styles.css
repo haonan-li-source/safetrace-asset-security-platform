@@ -162,6 +162,9 @@ h3 { font-size: 1.2rem; }
 .map-road { fill: none; stroke: #cbd8df; stroke-width: 12; stroke-linecap: round; opacity: 0.6; }
 .route-line { fill: none; stroke: var(--brand); stroke-width: 5; stroke-linecap: round; stroke-dasharray: 8 8; }
 .moving-dot { fill: #fff; stroke: var(--brand-dark); stroke-width: 5; }
+.geofence-ring { fill: rgba(11, 107, 105, 0.08); stroke: var(--brand); stroke-width: 2.5; stroke-dasharray: 6 5; }
+.geofence-ring.is-alert { fill: rgba(168, 90, 20, 0.12); stroke: var(--warning); stroke-width: 3; }
+.geofence-label { fill: var(--brand-dark); font-size: 10px; font-weight: 750; letter-spacing: 0.08em; }
 
 .actions {
   display: flex;
@@ -219,6 +222,23 @@ footer {
   padding: 10px 28px 38px;
   color: var(--muted);
   font-size: 0.88rem;
+}
+
+body.capture-mode .site-header,
+body.capture-mode .intro,
+body.capture-mode .scenario-detail,
+body.capture-mode .scope,
+body.capture-mode footer {
+  display: none;
+}
+
+body.capture-mode main {
+  max-width: 1440px;
+  padding: 36px;
+}
+
+body.capture-mode .workspace {
+  margin: 0;
 }
 
 @media (max-width: 780px) {

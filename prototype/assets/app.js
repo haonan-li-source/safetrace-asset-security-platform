@@ -76,6 +76,7 @@ const scenarios = {
 const tabs = document.querySelectorAll(".scenario-tab");
 const routePath = document.querySelector("#routePath");
 const movingDot = document.querySelector("#movingDot");
+const geofenceRing = document.querySelector("#geofenceRing");
 const mapTag = document.querySelector("#mapTag");
 const mapAlert = document.querySelector("#mapAlert");
 const deviceName = document.querySelector("#deviceName");
@@ -130,6 +131,7 @@ function setScenario(key) {
     })
   );
   renderLogs(data.logs);
+  geofenceRing.classList.remove("is-alert");
 }
 
 function replayRoute() {
@@ -158,6 +160,7 @@ function appendEvent(status, alert, message) {
 tabs.forEach((tab) => tab.addEventListener("click", () => setScenario(tab.dataset.scenario)));
 document.querySelector("#replayRoute").addEventListener("click", replayRoute);
 document.querySelector("#triggerFence").addEventListener("click", () => {
+  geofenceRing.classList.add("is-alert");
   appendEvent("Review needed", "Geofence event recorded", "Geofence status changed; position preserved for review.");
 });
 document.querySelector("#triggerSos").addEventListener("click", () => {
@@ -165,4 +168,11 @@ document.querySelector("#triggerSos").addEventListener("click", () => {
 });
 
 setScenario("bike");
+
+const captureMode = new URLSearchParams(window.location.search).get("capture");
+if (captureMode === "geofence") {
+  document.body.classList.add("capture-mode");
+  geofenceRing.classList.add("is-alert");
+  appendEvent("Review needed", "Geofence event recorded", "Asset crossed the electronic boundary; position and device state preserved for review.");
+}
 
