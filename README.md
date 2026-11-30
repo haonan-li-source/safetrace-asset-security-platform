@@ -4,7 +4,7 @@
 
 SafeTrace is an interactive prototype for protecting electric bicycles, cross-border luggage, and other high-value assets. It extends a basic GPS and BeiDou tracking concept into a decision workflow for device status, route review, geofence events, tiered alerts, and user response.
 
-The project was recognized as a provincial outstanding entrepreneurship project and received an RMB 15,000 university entrepreneurship grant.
+SafeTrace was completed as a Beijing municipal-level entrepreneurship training project and received an **Outstanding** completion rating.
 
 ![SafeTrace multi-scenario asset protection console with web and mobile interfaces](docs/system-showcase.png)
 
@@ -17,6 +17,14 @@ The project was recognized as a provincial outstanding entrepreneurship project 
 - Represent geofence, abnormal-movement, low-battery, and SOS events.
 - Combine asset type, movement context, device condition, and time context in an explainable rule-based risk view.
 - Present response recommendations and privacy reminders alongside the risk level.
+
+## Project materials
+
+This was a Chinese university entrepreneurship program, so the official project documents and certificate are in Chinese. The English descriptions below are provided for international review.
+
+- [Business plan — Chinese original, public copy](reports/safetrace-business-plan-zh-public.pdf) (20 pages). Student identification numbers were redacted; the project content is otherwise retained.
+- [Completion report — Chinese original, public excerpt](reports/safetrace-completion-report-zh-public-excerpt.pdf) (pages 1–7). Blank institutional review pages were omitted.
+- [Official completion certificate — Chinese original](evidence/safetrace-outstanding-completion-certificate.pdf). The certificate identifies the project as municipal-level and records an Outstanding completion rating.
 
 ## Try it locally
 
@@ -40,5 +48,5 @@ Three simulated scenarios were used to verify the complete sense-assess-respond 
 
 ## Evidence and limits
 
-All routes, device readings, event logs, and dashboard values are simulated demonstration data. The project reached the product-concept and interactive-prototype stage; it does not claim mass-produced hardware, commercial sales, or large-scale user validation. The public repository contains only the prototype and non-sensitive technical documentation.
+All routes, device readings, event logs, and dashboard values are simulated demonstration data. The project reached the product-concept and interactive-prototype stage; it does not claim mass-produced hardware, commercial sales, or large-scale user validation. The public repository contains the prototype, privacy-reviewed project documents, and official recognition evidence. Student identification numbers and blank administrative pages were removed from the public copies.
 
