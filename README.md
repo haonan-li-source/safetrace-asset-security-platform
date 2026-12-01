@@ -4,7 +4,7 @@
 
 SafeTrace is an interactive prototype for protecting electric bicycles, cross-border luggage, and other high-value assets. It extends a basic GPS and BeiDou tracking concept into a decision workflow for device status, route review, geofence events, tiered alerts, and user response.
 
-SafeTrace was completed as a Beijing municipal-level entrepreneurship training project and received an **Outstanding** completion rating.
+SafeTrace was completed as a Beijing municipal-level entrepreneurship training project, received an **Outstanding** completion rating, and received an **RMB 15,000 university entrepreneurship grant**.
 
 ![SafeTrace multi-scenario asset protection console with web and mobile interfaces](docs/system-showcase.png)
 
