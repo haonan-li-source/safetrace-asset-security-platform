@@ -48,5 +48,5 @@ Three simulated scenarios were used to verify the complete sense-assess-respond 
 
 ## Evidence and limits
 
-All routes, device readings, event logs, and dashboard values are simulated demonstration data. The project reached the product-concept and interactive-prototype stage; it does not claim mass-produced hardware, commercial sales, or large-scale user validation. The public repository contains the prototype, privacy-reviewed project documents, and official recognition evidence. Student identification numbers and blank administrative pages were removed from the public copies.
+All routes, device readings, event logs, and dashboard values are simulated demonstration data. The project reached the product-concept and interactive-prototype stage; it does not claim mass-produced hardware, commercial sales, or large-scale user validation. The repository provides the working prototype, project documents, and official recognition evidence.
 
