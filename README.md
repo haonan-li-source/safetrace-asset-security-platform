@@ -20,8 +20,10 @@ SafeTrace was completed as a Beijing municipal-level entrepreneurship training p
 
 ## Project materials
 
-This was a Chinese university entrepreneurship program, so the official project documents and certificate are in Chinese. The English descriptions below are provided for international review.
+The team submitted the plan and completion report in Chinese for a university entrepreneurship program. The English editions are provided for international review.
 
+- [Business plan — English translation (PDF)](reports/safetrace-business-plan-en.pdf). Edited for English reading, with the proposed rollout, financial projections, and market research.
+- [Completion report excerpt — English translation (PDF)](reports/safetrace-completion-report-en-public-excerpt.pdf).
 - [Business plan — Chinese original, public copy](reports/safetrace-business-plan-zh-public.pdf) (20 pages). Student identification numbers were redacted; the project content is otherwise retained.
 - [Completion report — Chinese original, public excerpt](reports/safetrace-completion-report-zh-public-excerpt.pdf) (pages 1–7). Blank institutional review pages were omitted.
 - [Official completion certificate — Chinese original](evidence/safetrace-outstanding-completion-certificate.pdf). The certificate identifies the project as municipal-level and records an Outstanding completion rating.
