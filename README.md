@@ -2,6 +2,8 @@
 
 # SafeTrace Asset Security Decision Support Prototype
 
+[Try the simulated prototype](https://haonan-li-source.github.io/lihaonan.github.io/demos/safetrace/) · [Read the business plan in English](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/safetrace-business-plan-en.pdf) · [Chinese original](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/safetrace-business-plan-zh-public.pdf)
+
 SafeTrace is an interactive prototype for protecting electric bicycles, cross-border luggage, and other high-value assets. It extends a basic GPS and BeiDou tracking concept into a decision workflow for device status, route review, geofence events, tiered alerts, and user response.
 
 SafeTrace was completed as a Beijing municipal-level entrepreneurship training project, received an **Outstanding** completion rating, and received an **RMB 15,000 university entrepreneurship grant**.
@@ -22,15 +24,13 @@ SafeTrace was completed as a Beijing municipal-level entrepreneurship training p
 
 The team submitted the plan and completion report in Chinese for a university entrepreneurship program. The English editions are provided for international review.
 
-- [Business plan — English translation (PDF)](reports/safetrace-business-plan-en.pdf). Edited for English reading, with the proposed rollout, financial projections, and market research.
 - [Completion report excerpt — English translation (PDF)](reports/safetrace-completion-report-en-public-excerpt.pdf).
-- [Business plan — Chinese original, public copy](reports/safetrace-business-plan-zh-public.pdf) (20 pages). Student identification numbers were redacted; the project content is otherwise retained.
 - [Completion report — Chinese original, public excerpt](reports/safetrace-completion-report-zh-public-excerpt.pdf) (pages 1–7). Blank institutional review pages were omitted.
 - [Official completion certificate — Chinese original](evidence/safetrace-outstanding-completion-certificate.pdf). The certificate identifies the project as municipal-level and records an Outstanding completion rating.
 
 ## Try it locally
 
-Open [`prototype/index.html`](prototype/index.html) in a modern browser. The prototype is a static HTML/CSS/JavaScript application and requires no build step.
+After cloning or downloading the repository, open `prototype/index.html` in a modern browser. The prototype is a static HTML/CSS/JavaScript application and requires no build step.
 
 ```text
 prototype/
