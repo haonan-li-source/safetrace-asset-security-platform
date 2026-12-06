@@ -24,9 +24,9 @@ SafeTrace 作为北京市级大学生创新创业训练计划项目完成，获�
 
 项目由中国高校创业训练计划组织，正式材料以中文提交。下列英文译本供国际审阅。
 
-- [结题报告公开节选英文译本（PDF）](reports/safetrace-completion-report-en-public-excerpt.pdf)。
-- [结题报告——中文原件公开节选](reports/safetrace-completion-report-zh-public-excerpt.pdf)（第 1–7 页）：删除了没有填写内容的校内评审页。
-- [优秀结项证书——官方中文原件](evidence/safetrace-outstanding-completion-certificate.pdf)：证书明确记载项目级别为市级、鉴定等级为优秀。
+- [结题报告公开节选英文译本（PDF）](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/safetrace-completion-report-en-public-excerpt.pdf)。
+- [结题报告——中文原件公开节选](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/safetrace-completion-report-zh-public-excerpt.pdf)（第 1–7 页）：删除了没有填写内容的校内评审页。
+- [优秀结项证书——官方中文原件](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/safetrace-outstanding-completion-certificate.pdf)：证书明确记载项目级别为市级、鉴定等级为优秀。
 
 ## 查看方式
 

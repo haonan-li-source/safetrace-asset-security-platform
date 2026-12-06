@@ -24,9 +24,9 @@ SafeTrace was completed as a Beijing municipal-level entrepreneurship training p
 
 The team submitted the plan and completion report in Chinese for a university entrepreneurship program. The English editions are provided for international review.
 
-- [Completion report excerpt — English translation (PDF)](reports/safetrace-completion-report-en-public-excerpt.pdf).
-- [Completion report — Chinese original, public excerpt](reports/safetrace-completion-report-zh-public-excerpt.pdf) (pages 1–7). Blank institutional review pages were omitted.
-- [Official completion certificate — Chinese original](evidence/safetrace-outstanding-completion-certificate.pdf). The certificate identifies the project as municipal-level and records an Outstanding completion rating.
+- [Completion report excerpt — English translation (PDF)](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/safetrace-completion-report-en-public-excerpt.pdf).
+- [Completion report — Chinese original, public excerpt](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/safetrace-completion-report-zh-public-excerpt.pdf) (pages 1–7). Blank institutional review pages were omitted.
+- [Official completion certificate — Chinese original](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/safetrace-outstanding-completion-certificate.pdf). The certificate identifies the project as municipal-level and records an Outstanding completion rating.
 
 ## Try it locally
 
