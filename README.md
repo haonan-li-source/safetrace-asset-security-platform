@@ -2,7 +2,7 @@
 
 # SafeTrace Asset Security Decision Support Prototype
 
-[Read the English business plan on GitHub](reports/READ-ONLINE.md) · [English PDF](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/safetrace-business-plan-en.pdf) · [Chinese original](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/safetrace-business-plan-zh-public.pdf)
+[Read the business plan in English](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/safetrace-business-plan-en.pdf) · [Chinese original](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/safetrace-business-plan-zh-public.pdf)
 
 SafeTrace is an interactive prototype for protecting electric bicycles, cross-border luggage, and other high-value assets. It extends a basic GPS and BeiDou tracking concept into a decision workflow for device status, route review, geofence events, tiered alerts, and user response.
 
