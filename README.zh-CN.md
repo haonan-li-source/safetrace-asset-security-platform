@@ -2,7 +2,7 @@
 
 # SafeTrace 资产安全决策支持原型
 
-[体验模拟原型](https://haonan-li-source.github.io/lihaonan.github.io/demos/safetrace/) · [创业方案中文原稿](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/safetrace-business-plan-zh-public.pdf) · [英文译本](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/safetrace-business-plan-en.pdf)
+[创业方案中文原稿](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/safetrace-business-plan-zh-public.pdf) · [英文译本](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/safetrace-business-plan-en.pdf)
 
 SafeTrace 是面向电动自行车、跨境行李和高价值设备的交互原型。项目在基础 GPS/北斗定位概念上增加了设备状态、轨迹回放、电子围栏事件、分级提醒和用户响应流程。
 
