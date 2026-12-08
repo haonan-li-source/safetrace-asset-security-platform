@@ -46,7 +46,7 @@ I led the technical work in a five-person team and contributed across product pl
 
 ## Scenario evaluation and conclusion
 
-Three simulated scenarios were used to verify the complete sense-assess-respond flow. The prototype combines route, geofence, battery, time, and SOS context to produce a risk level, the reasons behind it, and a corresponding response recommendation. The result is a working decision-support demonstration rather than a location-only mock-up. Because all events are simulated, the project does not claim detection accuracy, real-world loss reduction, hardware reliability, or commercial adoption.
+We tested the full workflow from event sensing to risk assessment and response recommendations in three simulated scenarios: an electric bicycle, luggage, and a high-value asset. The prototype shows the risk level, the reasons for it, and the recommended action.
 
 ## Evidence and limits
 
