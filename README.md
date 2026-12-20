@@ -2,7 +2,7 @@
 
 # SafeTrace Asset Security Decision Support Prototype
 
-[Read the business plan in English](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/safetrace-business-plan-en.pdf) · [Chinese original](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/safetrace-business-plan-zh-public.pdf)
+[SafeTrace Business Plan (English translation, PDF)](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/safetrace-business-plan-en.pdf) · [SafeTrace Business Plan (Chinese original, PDF)](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/safetrace-business-plan-zh-public.pdf)
 
 SafeTrace is an interactive prototype for protecting electric bicycles, cross-border luggage, and other high-value assets. It extends a basic GPS and BeiDou tracking concept into a decision workflow for device status, route review, geofence events, tiered alerts, and user response.
 
@@ -24,9 +24,9 @@ SafeTrace was completed as a Beijing municipal-level entrepreneurship training p
 
 The team submitted the plan and completion report in Chinese for a university entrepreneurship program. The English editions are provided for international review.
 
-- [Completion report excerpt — English translation (PDF)](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/safetrace-completion-report-en-public-excerpt.pdf).
-- [Completion report — Chinese original, public excerpt](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/safetrace-completion-report-zh-public-excerpt.pdf) (pages 1–7). Blank institutional review pages were omitted.
-- [Official completion certificate — Chinese original](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/safetrace-outstanding-completion-certificate.pdf). The certificate identifies the project as municipal-level and records an Outstanding completion rating.
+- [SafeTrace Completion Report Excerpt (English translation, PDF)](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/safetrace-completion-report-en-public-excerpt.pdf).
+- [SafeTrace Completion Report Excerpt (Chinese original, PDF)](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/safetrace-completion-report-zh-public-excerpt.pdf) (pages 1–7). Blank institutional review pages were omitted.
+- [SafeTrace Outstanding Completion Certificate (Chinese original)](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/safetrace-outstanding-completion-certificate.pdf). The certificate identifies the project as municipal-level and records an Outstanding completion rating.
 
 ## Try it locally
 

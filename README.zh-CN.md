@@ -2,7 +2,7 @@
 
 # SafeTrace 资产安全决策支持原型
 
-[创业方案中文原稿](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/safetrace-business-plan-zh-public.pdf) · [英文译本](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/safetrace-business-plan-en.pdf)
+[SafeTrace 创业计划书（中文原稿）](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/safetrace-business-plan-zh-public.pdf) · [SafeTrace 创业计划书（英文译版）](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/safetrace-business-plan-en.pdf)
 
 SafeTrace 是面向电动自行车、跨境行李和高价值设备的交互原型。项目在基础 GPS/北斗定位概念上增加了设备状态、轨迹回放、电子围栏事件、分级提醒和用户响应流程。
 
@@ -24,9 +24,9 @@ SafeTrace 作为北京市级大学生创新创业训练计划项目完成，获�
 
 项目由中国高校创业训练计划组织，正式材料以中文提交。下列英文译本供国际审阅。
 
-- [结题报告公开节选英文译本（PDF）](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/safetrace-completion-report-en-public-excerpt.pdf)。
-- [结题报告——中文原件公开节选](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/safetrace-completion-report-zh-public-excerpt.pdf)（第 1–7 页）：删除了没有填写内容的校内评审页。
-- [优秀结项证书——官方中文原件](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/safetrace-outstanding-completion-certificate.pdf)：证书明确记载项目级别为市级、鉴定等级为优秀。
+- [SafeTrace 结题报告公开节选（英文译版）](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/safetrace-completion-report-en-public-excerpt.pdf)。
+- [SafeTrace 结题报告公开节选（中文原稿）](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/safetrace-completion-report-zh-public-excerpt.pdf)（第 1–7 页）：删除了没有填写内容的校内评审页。
+- [SafeTrace 优秀结项证书（中文原件）](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/safetrace-outstanding-completion-certificate.pdf)：证书明确记载项目级别为市级、鉴定等级为优秀。
 
 ## 查看方式
 
